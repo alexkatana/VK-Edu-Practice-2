@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!requirements.txt
+!app.py
+!schema.sql
+!questions.json
+!documents/
+!documents/**

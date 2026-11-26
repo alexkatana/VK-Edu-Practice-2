@@ -1,0 +1,9 @@
+[
+  {"question": "За сколько рабочих дней подать заявку на ноутбук?", "source": "it-equipment.docx", "contains": "три рабочих дня"},
+  {"question": "Как оформить гостевой пропуск VIS-17?", "source": "visitor-access.docx", "contains": "VIS-17"},
+  {"question": "Какой лимит оплаты гостиницы в командировке?", "source": "business-travel.docx", "contains": "6500"},
+  {"question": "Куда сообщить о недоступности сервиса?", "source": "incident-response.docx", "contains": "дежурному инженеру"},
+  {"question": "Сколько суток хранится ночная копия?", "source": "backups.docx", "contains": "14 суток"},
+  {"question": "What file encryption algorithm does SEC-04 require?", "source": "file-sharing.pdf", "contains": "AES-256"},
+  {"question": "Какая парковка предусмотрена для электросамокатов?", "source": null, "contains": null}
+]
